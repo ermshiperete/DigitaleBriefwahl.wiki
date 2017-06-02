@@ -4,6 +4,8 @@
 
 ## Vorbereitung
 
+### Erstellen des GPG Schlüsselpaars
+
 Im Folgenden werden die notwendigen Schritte auf der Kommandozeile beschrieben. Eine Anleitung für die grafische Oberfläche findet sich z.B. [hier](https://gpg4win.de/doc/de/gpg4win-compendium_12.html).
 
 - Erzeugen eines GPG Schlüsselpaars (2048 bits RSA+RSA - das ist der Default im aktuellen GPG)
@@ -28,10 +30,14 @@ Im Folgenden werden die notwendigen Schritte auf der Kommandozeile beschrieben. 
 
 - Export des öffentlichen Schlüssels
 
-    Der öffentliche Schlüssel wird in der DigitalenBriefwahl-Anwendung benötigt, um den ausgefüllten Wahlzettel zu verschlüsseln. In gpg4win findet sich die Funktionalität als "Export Certificates".
+    Der öffentliche Schlüssel wird in der DigitalenBriefwahl-Anwendung benötigt, um den ausgefüllten Stimmzettel zu verschlüsseln. In gpg4win findet sich die Funktionalität als "Export Certificates".
 
         gpg --output /tmp/<Schlüssel-ID>.asc --armor --export <Schlüssel-ID>
 
     z.B.
 
         gpg --output /tmp/13D30BFB8207E55E.asc --armor --export 13D30BFB8207E55E
+
+### Erstellen des Stimmzettels
+
+### Packen der DigitalenBriefwahl-Anwendung
