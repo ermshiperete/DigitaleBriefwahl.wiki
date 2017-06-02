@@ -18,11 +18,13 @@ Im Folgenden werden die notwendigen Schritte auf der Kommandozeile beschrieben. 
 
 - Backup des GPG Schlüsselpaars
 
-        gpg --output /tmp/briefwahl-private.asc --armor --export-secret-keys <Schlüssel-ID>
+        gpg --output /tmp/briefwahl-private.asc --armor \
+            --export-secret-keys <Schlüssel-ID>
 
     z.B.
 
-        gpg --output /tmp/briefwahl-private.asc --armor --export-secret-keys 13D30BFB8207E55E
+        gpg --output /tmp/briefwahl-private.asc --armor \
+            --export-secret-keys 13D30BFB8207E55E
 
     Das Backup sowie das Passwort sollten an einem sicheren Platz hinterlegt werden; nur der Wahlausschuss darf darauf Zugriff haben. 
 
