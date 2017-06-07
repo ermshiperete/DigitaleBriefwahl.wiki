@@ -1,0 +1,16 @@
+Mittels der unverschlüsselten Stimmzetteldatei sowie der Datei mit dem öffentlichen Schlüssel ist es möglich, die Verschlüsselung des Stimmzettels selbst vorzunehmen. Dafür muss erst der öffentliche Schlüssel in GPG importiert werden:
+
+     gpg --import The_big_election_2017_13D30BFB8207E55E.asc 
+
+Die daraufhin erfolgende Ausgabe sieht ungefähr so aus:
+
+     gpg: key 13D30BFB8207E55E: "Briefwahltest <election@example.com>" not changed
+     gpg: Total number processed: 1
+     gpg:              unchanged: 1
+
+Die ausgegebene Schlüssel-ID `13D30BFB8207E55E` (der nicht mit dem Dateinamen identisch sein muss!) wird benötigt, um
+den Stimmzettel zu verschlüsseln:
+
+    gpg --out The_big_election_2017_4f05348dfc3c4c0eabf18ee4c4637ba3.gpg --encrypt --recipient 13D30BFB8207E55E The_big_election_2017_4f05348dfc3c4c0eabf18ee4c4637ba3.txt
+
+Die damit erzeugte Datei `*.gpg` sollte nun als Anhang einer Email verschickt werden.
