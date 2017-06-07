@@ -11,7 +11,7 @@ Die daraufhin erfolgende Ausgabe sieht ungefähr so aus:
 Die ausgegebene Schlüssel-ID `13D30BFB8207E55E` (der nicht mit dem Dateinamen identisch sein muss!) wird benötigt, um
 den Stimmzettel zu verschlüsseln:
 
-    gpg --out The_big_election_2017_4f05348dfc3c4c0eabf18ee4c4637ba3.gpg --encrypt #
+    gpg --out The_big_election_2017_4f05348dfc3c4c0eabf18ee4c4637ba3.gpg --encrypt \
        --recipient 13D30BFB8207E55E The_big_election_2017_4f05348dfc3c4c0eabf18ee4c4637ba3.txt
 
 Die damit erzeugte Datei `*.gpg` sollte nun als Anhang einer Email verschickt werden.
