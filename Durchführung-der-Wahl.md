@@ -1,7 +1,13 @@
-Der Stimmberechtigte erhält die Datei `Wahl.exe`. Durch Ausführen der Datei wird die Digitale Briefwahl gestartet. Das Programmfenster zeigt die aktuellen Wahlen als Tabs an. 
+* Der Wahlausschus übergibt die Datei `Wahl.exe` an die Verwaltung
 
-Jeder Tab enthält die für diese Wahl möglichen Kandidaten. Mittels des Weiter- bzw. Zurück-Buttons kann zwischen den Tabs gewechselt werden. Auf der letzten Tab-Seite kann mit Hilfe des Abschicken-Buttons die Wahl abgeschlossen werden. Dabei wird geprüft, dass die Anzahl der abgegebenen Stimmen korrekt ist. Anschliessend wird der Stimmzettel mit dem öffentlichen Schlüssel des Wahlausschusses verschlüsselt und eine Email vorbereitet, die den verschlüsselten Stimmzettel als Anhang enthält.
+* Die Verwaltung verschickt die Wahlbenachrichtigung zusammen mit der `Wahl.exe` an alle Wahlberechtigten.
 
-Über das Menü ist es möglich, einen unverschlüsselten ausgefüllten Stimmzettel abzuspeichern. Dabei wird der Stimmzettel im temporären Verzeichnis abgespeichert. Der Dateiname wird in einer Meldung angezeigt.
+* Der Wahlberechtigte [[ruft die Datei Wahl.exe auf | Bedienung-der-Digitalen-Briefwahl-Anwendung ]], füllt den Stimmzettel aus und verschlüsselte den ausgefüllten
+  Stimmzettel mittels des öffentlichen Schlüssels des Wahlausschusses. Die so erzeugte Datei wird als Email-Anhang
+  an die Verwaltung geschickt.
 
-Ebenfalls ist es möglich, den öffentlichen Schlüssel des Wahlausschusses abzuspeichern. Daer Dateiname wird ebenfalls in einer Meldung angezeigt.
+* Die Verwaltung nimmt die Email in Empfang, prüft die Wahlberechtigung des Absenders und speichert den 
+  verschlüsselten Anhang in einem Verzeichnis ab, auf das der Wahlausschuss Zugriff hat.
+
+  Dabei ist es wichtig, dass der von der Digitalen Briefwahl Anwendung erzeugte zufällige Dateiname beibehalten wird,
+  damit eine Zuordnung zwischen Stimmzettel und Wähler nicht möglich ist.
