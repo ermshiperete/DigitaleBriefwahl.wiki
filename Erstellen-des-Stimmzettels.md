@@ -50,4 +50,4 @@ Der Abschnitt [Wahlen] definiert allgemeine Einstellungen für die Digitale Brie
   er nur als Stellvertreter kandidiert. Als Wert des Feldes werden die Stimmen angegeben, für die der
   Kandidat zur Verfügung steht.
 
-### Packen der DigitalenBriefwahl-Anwendung
+[[ Weiter mit: Packen der DigitalenBriefwahl-Anwendung | Packen-der-DigitalenBriefwahl-Anwendung ]]
