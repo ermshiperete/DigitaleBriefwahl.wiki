@@ -40,6 +40,3 @@ Im Folgenden werden die notwendigen Schritte auf der Kommandozeile beschrieben. 
 
         gpg --output /tmp/13D30BFB8207E55E.asc --armor --export 13D30BFB8207E55E
 
-### Erstellen des Stimmzettels
-
-### Packen der DigitalenBriefwahl-Anwendung
