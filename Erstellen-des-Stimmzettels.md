@@ -1,4 +1,4 @@
-Der Stimmzettel wird durch eine Datei `wahl.ini` definiert (Achtung: Kleinschreibung des Dateinamens ist notwendig, damit die Digitale Briefwahl auch unter Linux funktioniert). Diese besteht aus verschiedenen Abschnitten, die die einzelnen Wahlen sowie die Kandidaten und die Anzahl der zu vergebenden Stimmen beschreiben.
+Der Stimmzettel wird durch eine Datei `wahl.ini` definiert (_Achtung: Kleinschreibung des Dateinamens ist notwendig, damit die Digitale Briefwahl auch unter Linux funktioniert_). Diese besteht aus verschiedenen Abschnitten, die die einzelnen Wahlen sowie die Kandidaten und die Anzahl der zu vergebenden Stimmen beschreiben.
 
 	[Wahlen]
 	Title=The big election 2017
