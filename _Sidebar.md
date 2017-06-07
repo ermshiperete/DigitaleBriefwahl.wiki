@@ -6,4 +6,7 @@
 
 [[ Durchführung der Wahl | Durchführung-der-Wahl ]]
 
+* [[ Bedienung der Anwendung | Bedienung-der-Digitalen-Briefwahl-Anwendung ]]
+* [[ Manuelle Verschlüsselung des Stimmzettels | Manuelle-Verschlüsselung-des-Stimmzettels ]]
+
 [[ Auszählung der Stimmzettel | Auszählung-der-Stimmzettel ]]
