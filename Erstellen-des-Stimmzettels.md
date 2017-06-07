@@ -17,6 +17,7 @@ Der Stimmzettel wird durch eine Datei `wahl.ini` definiert (Achtung: Kleinschrei
 	Text=Some description
 	Typ=Weighted
 	Stimmen=3
+	ZwischentextVor1=The famous mouse
 	Kandidat1=Mickey Mouse
 	Kandidat2=Donald Duck
 	LimitKandidat2=2-3
@@ -38,16 +39,19 @@ Der Abschnitt [Wahlen] definiert allgemeine Einstellungen für die Digitale Brie
 ## Abschnitt für die Wahldefinition
 
 * Der Abschnitt muss den selben Namen erhalten, der unter `Wahlx=` angegeben wurde.
+* `Text=` erlaubt die Angabe von erläuterndem Text, der z.B. erläutert, was gewählt wird.
 * `Typ=` legt die Art der Wahl fest. Mögliche Werte sind `YesNo` und `Weighted`. Bei `YesNo` werden alle
   Kandidaten aufgelistet mit jeweils der Auswahlmöglichkeit 'Ja', 'Nein' und 'Enthaltung'. `Weighted`
   wird für das Punktesystem verwendet, bei dem die Reihenfolge der Stimmen mit in die Stimmzählung
   eingeht. Entsprechend der Anzahl der abzugebenden Stimmen werden Auswahlfelder angezeigt, mit denen
   die Kandidaten gewählt werden können.
 * `Stimmen=` legt die Anzahl der abzugebenden Stimmen fest.
-* `Kandidatx=` listet die Kandidaten auf. `x` wird dabei von 1 an inkrementiert. Je Feld sollte ein
+* `KandidatX=` listet die Kandidaten auf. `X` wird dabei von 1 an inkrementiert. Je Feld sollte ein
   Name stehen.
-* `LimitKandidatx=` hiermit können Einschränkungen für den Kandidaten `x` festgelegt werden, z.B. wenn
+* `LimitKandidatX=` hiermit können Einschränkungen für den Kandidaten `X` festgelegt werden, z.B. wenn
   er nur als Stellvertreter kandidiert. Als Wert des Feldes werden die Stimmen angegeben, für die der
   Kandidat zur Verfügung steht.
+* `ZwischentextVorX=` wird vor Kandidate `X` bzw. vor der Stimme `X` angezeigt. Es kann damit als
+  Zwischenüberschrift dienen.
 
 [[ Weiter mit: Packen der DigitalenBriefwahl-Anwendung | Packen-der-DigitalenBriefwahl-Anwendung ]]
