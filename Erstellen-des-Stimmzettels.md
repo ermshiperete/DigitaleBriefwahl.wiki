@@ -1,37 +1,55 @@
 Der Stimmzettel wird durch eine Datei `wahl.ini` definiert (_Achtung: Kleinschreibung des Dateinamens ist notwendig, damit die Digitale Briefwahl auch unter Linux funktioniert_). Diese besteht aus verschiedenen Abschnitten, die die einzelnen Wahlen sowie die Kandidaten und die Anzahl der zu vergebenden Stimmen beschreiben.
 
 	[Wahlen]
-	Title=The big election 2017
-	Wahl1=First Election
-	Wahl2=Second Election
-	Email=election@example.com
-	PublicKey = 12345678.asc
+	Titel=Vereinswahlen 2017
+	Wahl1=Geschäftsführer
+	Wahl2=Vorstand
+	Wahl3=Feldbeirat
+	PublicKey=13D30BFB8207E55E.asc
+	Email=wahl@example.com
 
-	[First Election]
-	Text=A short description of the election
+	[Geschäftsführer]
+	Text=Hiermit wähle ich als Geschäftsführer:
 	Typ=YesNo
 	Stimmen=1
-	Kandidat1=Mickey Mouse
+	Kandidat1=Siegfried Siegreich
 
-	[Second Election]
-	Text=Some description
+	[Vorstand]
+	Text=Hiermit wähle ich folgende Person in den Vorstand:
 	Typ=Weighted
-	Stimmen=3
-	ZwischentextVor1=The famous mouse
-	Kandidat1=Mickey Mouse
-	Kandidat2=Donald Duck
-	LimitKandidat2=2-3
-	Kandidat3=Dagobert Duck
-	Kandidat4=Goofy
+	Stimmen=1
+	Kandidat1=Max Mayer
+	Kandidat2=Anton Anders
+	Kandidat3=Gustav Graf
+
+	[Feldbeirat]
+	Text=Hiermit wähle ich folgende Personen in folgender Reihenfolge in den Feldbeirat:
+	Typ=Weighted
+	ZwischentextVor1=Mitglieder im Feldbeirat
+	ZwischentextVor4=Stellvertreter
+	Stimmen=6
+	Kandidat1=Konrad Kunz
+	Kandidat2=Heinrich Hinz*
+	LimitKandidat2=4-6
+	Kandidat3=Adelgunde Schmidt
+	Kandidat4=Oskar Otto
+	Kandidat5=Markus Müller
+	Kandidat6=Franz Fern*
+	LimitKandidat6=4-6
+	Kandidat7=Nicole Nah
+	Kandidat8=Ilse da Weg
+	Kandidat9=Wolfgang Vonwo
+	Kandidat10=Martin Luther*
+	LimitKandidat10=4-6
 
 ## Abschnitt für Allgemeine Festlegungen
 
 Der Abschnitt [Wahlen] definiert allgemeine Einstellungen für die Digitale Briefwahl:
 
 * `Title=` Titel der Wahl
-* `Wahlx=` definiert die verschiedenen Wahlen, z.B. Geschäftsführer sowie Vorstand, die in dieser Wahl
+* `WahlX=` definiert die verschiedenen Wahlen, z.B. Geschäftsführer sowie Vorstand, die in dieser Wahl
   gewählt werden. Je Wahl muss ein Abschnitt in der `wahl.ini` vorhanden sein, der die Kandiaten auflistet.
-  `x` muss fortlaufend von 1 an nummeriert werden.
+  `X` muss fortlaufend von 1 an nummeriert werden.
 * `Email=` die Email-Adresse, an die der ausgefüllte, verschlüsselte Stimmzettel gesendet wird
 * `PublicKey=` Dateiname des öffentlichen Schlüssels, mit dem der ausgefüllte Stimmzettel verschlüsselt
   wird (siehe oben). Bitte Groß-/Kleinschreibung des Dateinamens beachten!
