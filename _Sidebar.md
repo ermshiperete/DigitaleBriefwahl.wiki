@@ -12,3 +12,5 @@
 * [[ Manuelle Verschlüsselung des Stimmzettels | Manuelle-Verschlüsselung-des-Stimmzettels ]]
 
 [[ Auszählung der Stimmzettel | Auszählung-der-Stimmzettel ]]
+
+[[ Hinweise zum Datenschutz | Hinweise-zum-Datenschutz ]]
