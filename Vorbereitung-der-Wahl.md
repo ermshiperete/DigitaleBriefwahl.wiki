@@ -2,6 +2,12 @@
 
 - Installiertes GPG/OpenPGP (Windows: [gpg4win](https://www.gpg4win.org/))
 
+## Installation
+
+- Download der letzten Version von [GitHub](https://github.com/ermshiperete/DigitaleBriefwahl/releases)
+- Entpacken der Datei `DigitaleBriefwahl_*.zip` in ein beliebiges Verzeichnis. Die entpackten Dateien
+  werden in den weiteren Schritten benötigt.
+
 ## Vorbereitung
 
 ### Erstellen des GPG Schlüsselpaars
