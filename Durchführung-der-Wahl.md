@@ -2,9 +2,13 @@
 
 * Die Verwaltung verschickt die Wahlbenachrichtigung zusammen mit der `Wahl.exe` an alle Wahlberechtigten.
 
-* Der Wahlberechtigte [[ruft die Datei Wahl.exe auf | Bedienung-der-Digitalen-Briefwahl-Anwendung ]], füllt den Stimmzettel aus und verschlüsselte den ausgefüllten
-  Stimmzettel mittels des öffentlichen Schlüssels des Wahlausschusses. Die so erzeugte Datei wird als Email-Anhang
-  an die Verwaltung geschickt.
+  **Hinweis:** Neben der `Wahl.exe` sollte auch der öffentliche Schlüssel sowie der Stimmzettel mitgeschickt
+  werden - letztere für diejenigen Personen, die den Stimmzettel
+  [[ manuell verschlüsseln | Manuelle-Verschlüsselung-des-Stimmzettels ]] wollen.
+
+* Der Wahlberechtigte [[ruft die Datei Wahl.exe auf | Bedienung-der-Digitalen-Briefwahl-Anwendung ]], füllt den 
+  Stimmzettel aus und verschlüsselt den ausgefüllten Stimmzettel mittels des öffentlichen Schlüssels des
+  Wahlausschusses. Die so erzeugte Datei wird als Email-Anhang an die Verwaltung geschickt.
 
 * Die Verwaltung nimmt die Email in Empfang, prüft die Wahlberechtigung des Absenders und speichert den 
   verschlüsselten Anhang in einem Verzeichnis ab, auf das der Wahlausschuss Zugriff hat.
