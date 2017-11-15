@@ -4,7 +4,8 @@ Diese Seite gibt einen Überblick über den Ablauf einer Wahl und die dabei bete
 
 * **Wahlausschuss**: zuständig für die Durchführung der Wahl sowie die Auszählung der Stimmzettel
 * **Verwaltung**: verschickt Stimmzettel an die Wahlberechtigten; nimmt die ausgefüllten, verschlüsselten Stimmzettel
-  entgegen und speichert sie in einem Verzeichnis ab, auf das der Wahlausschuss zum Wahltag Zugriff hat
+  entgegen und speichert sie in einem Verzeichnis ab, auf das der Wahlausschuss zum Wahltag Zugriff hat. Die
+  Verwaltung hat keinen Einblick in den Inhalt der Stimmzettel.
 * **Wahlberechtigter**: füllt den Stimmzettel aus und schickt ihn verschlüsselt an den Wahlausschuss bzw. Verwaltung zurück
 
 ## Ablauf
