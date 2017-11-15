@@ -23,7 +23,7 @@ Diese Seite gibt einen Überblick über den Ablauf einer Wahl und die dabei bete
 
 * Die **Verwaltung** verschickt die Wahlbenachrichtigung zusammen mit der `Wahl.exe` an alle Wahlberechtigten.
 
-* Der **Wahlberechtigte** [[ruft die Datei `Wahl.exe`|Bedienung-der-Digitalen-Briefwahl-Anwendung]] auf, füllt den Stimmzettel aus und verschlüsselte den ausgefüllten
+* Der **Wahlberechtigte** [[ ruft die Datei Wahl.exe | Bedienung-der-Digitalen-Briefwahl-Anwendung ]] auf, füllt den Stimmzettel aus und verschlüsselte den ausgefüllten
   Stimmzettel mittels des öffentlichen Schlüssels des Wahlausschusses. Die so erzeugte Datei wird als Email-Anhang an 
   die Verwaltung geschickt.
 
