@@ -71,7 +71,9 @@ Der Abschnitt [Wahlen] definiert allgemeine Einstellungen für die Digitale Brie
 * `LimitKandidatX=` hiermit können Einschränkungen für den Kandidaten `X` festgelegt werden, z.B. wenn
   er nur als Stellvertreter kandidiert. Als Wert des Feldes werden die Stimmen angegeben, für die der
   Kandidat zur Verfügung steht.
-* `ZwischentextVorX=` wird vor Kandidate `X` bzw. vor der Stimme `X` angezeigt. Es kann damit als
+
+  **Hinweis:** es ist empfehlenswert, diese Kandidaten z.B. mit einem Sternchen (`*`) zu kennzeichnen.
+* `ZwischentextVorX=` wird vor Kandidat `X` bzw. vor der Stimme `X` angezeigt. Es kann damit als
   Zwischenüberschrift dienen.
 
 [[ Weiter mit: Packen der DigitalenBriefwahl-Anwendung | Packen-der-DigitalenBriefwahl-Anwendung ]]
