@@ -18,4 +18,4 @@ Die damit erzeugte Datei `*.gpg` sollte nun als Anhang einer Email verschickt we
 
 Die unverschlüsselte Stimmzetteldatei (im Beispiel oben `The_big_election_2017_4f05348dfc3c4c0eabf18ee4c4637ba3.txt`) kann entweder in der `Wahl.exe` ausgefüllt und dann abgespeichert werden, oder ein leerer Stimmzettel in einem Texteditor abgespeichert werden. In letzterem Fall sollte die Zufallszahl im Dateinamen (`4f05348dfc3c4c0eabf18ee4c4637ba3` im Beispiel) auf einen beliebigen zufälligen Wert geändert werden, um die Zuordnung zwischen Stimmzettel und Wähler zu erschweren. Wenn die Stimmzetteldatei aus der `Wahl.exe` heraus abgespeichert wurde, erhält sie automatisch einen zufälligen Namen.
 
-**Achtung:** Die Stimmzetteldatei nur mit dem öffentlichen Schlüssel des Wahlausschusses verschlüsseln. Keinesfalls mit dem eigenen Schlüssel unterschreiben, da die Wahl sonst nicht mehr geheim ist!
+**Achtung:** Die Stimmzetteldatei nur mit dem öffentlichen Schlüssel des Wahlausschusses verschlüsseln. Keinesfalls mit dem eigenen Schlüssel unterschreiben/signieren, da die Wahl sonst nicht mehr geheim ist!
