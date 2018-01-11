@@ -29,6 +29,8 @@ Der Stimmzettel kann entweder in der `Wahl.exe` ausgefüllt und dann abgespeiche
 	1. Winnie the Pooh
 	5. Roger Rabbit
 
+**Hinweis:** Damit aus dem (verschlüsselten) Stimmzettel nicht auf den Wähler geschlossen werden kann, sollten keine sonstigen Änderungen an der Stimmzetteldatei vorgenommen werden.
+
 Mittels der unverschlüsselten Stimmzetteldatei sowie der Datei mit dem öffentlichen Schlüssel des Wahlausschusses ist es möglich, die Verschlüsselung des Stimmzettels selbst vorzunehmen. Dafür muss erst der öffentliche Schlüssel des Wahlausschusses in GPG importiert werden:
 
      gpg --import Vereinswahlen_2018_13D30BFB8207E55E.asc 
