@@ -12,7 +12,7 @@
 
 ### Erstellen des GPG Schlüsselpaars
 
-Im Folgenden werden die notwendigen Schritte auf der Kommandozeile beschrieben. Eine Anleitung für die grafische Oberfläche findet sich z.B. [hier](https://gpg4win.de/doc/de/gpg4win-compendium_12.html).
+Im Folgenden werden die notwendigen Schritte auf der Kommandozeile beschrieben. Eine Anleitung für die grafische Oberfläche findet sich z.B. [hier](https://gpg4win.de/doc/de/gpg4win-compendium_12.html) (Kapitel 7 und 7.1; das GPG Schlüsselpaar wird hier als OpenPGP-Zertifikat bezeichnet).
 
 - Erzeugen eines GPG Schlüsselpaars (2048 bits RSA+RSA - das ist der Default im aktuellen GPG)
 
