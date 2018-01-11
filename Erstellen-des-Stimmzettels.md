@@ -54,6 +54,8 @@ Der Abschnitt [Wahlen] definiert allgemeine Einstellungen für die Digitale Brie
 * `PublicKey=` Dateiname des öffentlichen Schlüssels, mit dem der ausgefüllte Stimmzettel verschlüsselt
   wird (siehe oben). Bitte Groß-/Kleinschreibung des Dateinamens beachten!
 
+**Achtung:** Die Felder `Email=` und `PublicKey=` müssen unbedingt angepasst werden!
+
 ## Abschnitt für die Wahldefinition
 
 * Der Abschnitt muss den selben Namen erhalten, der unter `Wahlx=` angegeben wurde.
