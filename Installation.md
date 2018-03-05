@@ -12,6 +12,8 @@ des Launchers herunterladen (DigitaleBriefwahl.Launcher-*-Setup.exe, also z.B. D
 und ausführen. Die Installation erfolgt in einem schwarzen Terminal-Fenster, das nach der Installation mittels
 der "Return"-Taste geschlossen werden kann.
 
+[[ img/WindowsInstalled.png ]]
+
 ## Ubuntu/Wasta-Linux
 
 Unter https://launchpad.net/~ermshiperete/+archive/ubuntu/digitale-briefwahl ist ein Installationspaket verfügbar.
@@ -42,3 +44,5 @@ Auf der [GitHub Release-Seite](https://github.com/ermshiperete/DigitaleBriefwahl
 (DigitaleBriefwahl.Launcher.Mac-*.pkg, z.B. DigitaleBriefwahl.Launcher.Mac-0.2.1.pkg). Anschließend im Kontext-Menü der Datei (Ctrl-Klick)
 "Open" auswählen. Dies öffnet eine Warnung weil der Launcher nicht signiert ist. Mittels des "Open"-Buttons kann das Installationsprogramm
 für den Launcher jedoch gestart werden.
+
+[[ img/MacInstaller.png ]]
