@@ -1,0 +1,34 @@
+Die Digitale Briefwahl-Anwendung besteht aus zwei Teilen: 
+
+- einem Launcher, der einmalig installiert werden muss,
+- sowie dem Stimmzettel, der per Email verschickt wird und vom Launcher geöffnet wird.
+
+Die Installation ist abhängig vom verwendeten Betriebssystem:
+
+## Windows
+
+Auf der [GitHub Release-Seite](https://github.com/ermshiperete/DigitaleBriefwahl/releases) die neueste Version des Launchers herunterladen (DigitaleBriefwahl.Launcher-*-Setup.exe, also z.B. DigitaleBriefwahl.Launcher-0.2.0-Setup.exe) und ausführen. Die Installation erfolgt in einem schwarzen Terminal-Fenster, das nach der Installation mittels der "Return"-Taste geschlossen werden kann.
+
+## Ubuntu/Wasta-Linux
+
+Unter https://launchpad.net/~ermshiperete/+archive/ubuntu/digitale-briefwahl ist ein Installationspaket verfügbar.
+Dazu muss zuerst das Launchpad PPA zum System hinzugefügt werden. Anschliessend kann der Briefwahl-Launcher installiert werden. Dazu die folgenden Befehle in einem Terminalfenster ausführen:
+
+```
+sudo add-apt-repository ppa:ermshiperete/digitale-briefwahl
+sudo apt-get update
+sudo apd-get install digitale-briefwahl
+```
+
+Die Digitale Briefwahl benötigt ein aktuelles Mono. Falls das nicht bereits auf dem System installiert ist (z.B. weil
+andere SIL Software installiert ist), muss noch das SIL package repository installiert werden. Dazu den Anweisungen
+unter http://packages.sil.org/ folgen.
+
+### Andere Linux-Distributionen
+
+Unter dem [Launchpad-Link](https://launchpad.net/~ermshiperete/+archive/ubuntu/digitale-briefwahl) sind Pakete im *.deb-Format verfügbar. Es gibt verschiedene Tools, die diese in andere Format konvertieren können. Andernfalls sind die *.deb-Dateien im Prinzip einfach Zip-Dateien, die entpackt werden können. Allerdings müssen dann die Abhängigkeiten von Hand installiert werden: es muss ein Mono > 5 installiert sein (http://www.mono-project.com/download/stable/)
+
+## Mac OS X
+
+Auf der [GitHub Release-Seite](https://github.com/ermshiperete/DigitaleBriefwahl/releases) die neueste Version des Launchers herunterladen (DigitaleBriefwahl.Launcher.Mac-*.pkg, z.B. DigitaleBriefwahl.Launcher.Mac-0.2.1.pkg). Anschließend einen Ctrl-Klick (Rechts-Klick) auf die Datei. Dies öffnet eine Warnung mit einem "Open"-Button. Dadurch kann der Launcher installiert werden.
+
