@@ -8,6 +8,7 @@
 
 [[ Durchführung der Wahl | Durchführung-der-Wahl ]]
 
+* [[ Installation ]]
 * [[ Bedienung der Anwendung | Bedienung-der-Digitalen-Briefwahl-Anwendung ]]
 * [[ Manuelle Verschlüsselung des Stimmzettels | Manuelle-Verschlüsselung-des-Stimmzettels ]]
 

@@ -7,12 +7,16 @@ Die Installation ist abhängig vom verwendeten Betriebssystem:
 
 ## Windows
 
-Auf der [GitHub Release-Seite](https://github.com/ermshiperete/DigitaleBriefwahl/releases) die neueste Version des Launchers herunterladen (DigitaleBriefwahl.Launcher-*-Setup.exe, also z.B. DigitaleBriefwahl.Launcher-0.2.0-Setup.exe) und ausführen. Die Installation erfolgt in einem schwarzen Terminal-Fenster, das nach der Installation mittels der "Return"-Taste geschlossen werden kann.
+Auf der [GitHub Release-Seite](https://github.com/ermshiperete/DigitaleBriefwahl/releases) die neueste Version
+des Launchers herunterladen (DigitaleBriefwahl.Launcher-*-Setup.exe, also z.B. DigitaleBriefwahl.Launcher-0.2.0-Setup.exe)
+und ausführen. Die Installation erfolgt in einem schwarzen Terminal-Fenster, das nach der Installation mittels
+der "Return"-Taste geschlossen werden kann.
 
 ## Ubuntu/Wasta-Linux
 
 Unter https://launchpad.net/~ermshiperete/+archive/ubuntu/digitale-briefwahl ist ein Installationspaket verfügbar.
-Dazu muss zuerst das Launchpad PPA zum System hinzugefügt werden. Anschliessend kann der Briefwahl-Launcher installiert werden. Dazu die folgenden Befehle in einem Terminalfenster ausführen:
+Dazu muss zuerst das Launchpad PPA zum System hinzugefügt werden. Anschliessend kann der Briefwahl-Launcher
+installiert werden. Dazu die folgenden Befehle in einem Terminalfenster ausführen:
 
 ```
 sudo add-apt-repository ppa:ermshiperete/digitale-briefwahl
@@ -26,9 +30,15 @@ unter http://packages.sil.org/ folgen.
 
 ### Andere Linux-Distributionen
 
-Unter dem [Launchpad-Link](https://launchpad.net/~ermshiperete/+archive/ubuntu/digitale-briefwahl) sind Pakete im *.deb-Format verfügbar. Es gibt verschiedene Tools, die diese in andere Format konvertieren können. Andernfalls sind die *.deb-Dateien im Prinzip einfach Zip-Dateien, die entpackt werden können. Allerdings müssen dann die Abhängigkeiten von Hand installiert werden: es muss ein Mono > 5 installiert sein (http://www.mono-project.com/download/stable/)
+Unter dem [Launchpad-Link](https://launchpad.net/~ermshiperete/+archive/ubuntu/digitale-briefwahl) sind Pakete im
+*.deb-Format verfügbar. Es gibt verschiedene Tools, die diese in andere Format konvertieren können. Andernfalls
+sind die *.deb-Dateien im Prinzip einfach Zip-Dateien, die entpackt werden können. Allerdings müssen dann die
+Abhängigkeiten von Hand installiert werden: es muss ein Mono > 5 installiert sein
+(http://www.mono-project.com/download/stable/).
 
 ## Mac OS X
 
-Auf der [GitHub Release-Seite](https://github.com/ermshiperete/DigitaleBriefwahl/releases) die neueste Version des Launchers herunterladen (DigitaleBriefwahl.Launcher.Mac-*.pkg, z.B. DigitaleBriefwahl.Launcher.Mac-0.2.1.pkg). Anschließend einen Ctrl-Klick (Rechts-Klick) auf die Datei. Dies öffnet eine Warnung mit einem "Open"-Button. Dadurch kann der Launcher installiert werden.
-
+Auf der [GitHub Release-Seite](https://github.com/ermshiperete/DigitaleBriefwahl/releases) die neueste Version des Launchers herunterladen
+(DigitaleBriefwahl.Launcher.Mac-*.pkg, z.B. DigitaleBriefwahl.Launcher.Mac-0.2.1.pkg). Anschließend im Kontext-Menü der Datei (Ctrl-Klick)
+"Open" auswählen. Dies öffnet eine Warnung weil der Launcher nicht signiert ist. Mittels des "Open"-Buttons kann das Installationsprogramm
+für den Launcher jedoch gestart werden.
