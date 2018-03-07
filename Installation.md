@@ -34,6 +34,9 @@ Die Digitale Briefwahl benötigt ein aktuelles Mono. Falls das nicht bereits auf
 bereits andere SIL Software installiert ist), muss noch das SIL package repository installiert werden. Dazu den Anweisungen
 unter http://packages.sil.org/ folgen.
 
+**Hinweis:** Falls später beim Abschicken des Wahlzettels eine Fehlermeldung kommt, dass Thunderbird bereits
+ausgeführt wird, kann man versuchen, das Default Email-Programm neu zu setzten: In den System-Einstellungen die Kategorie _Details_ wählen, dann im Tab _Default Applications_ unter Email "Thunderbird Email" auswählen (selbst wenn das der einzige verfügbare Eintrag ist). In mindestens einem Fall hat das geholfen.
+
 ### Andere Linux-Distributionen
 
 Unter dem [Launchpad-Link](https://launchpad.net/~ermshiperete/+archive/ubuntu/digitale-briefwahl) sind Pakete im
