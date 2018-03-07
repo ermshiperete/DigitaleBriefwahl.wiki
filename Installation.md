@@ -5,9 +5,9 @@ Die Digitale Briefwahl-Anwendung besteht aus zwei Teilen:
 
 Die Installation ist abhängig vom verwendeten Betriebssystem:
 
-- [[ Windows | #windows ]]
-- [[ Linux | #ubuntuwasta-linux ]]
-- [[ Mac OS X | #mac-os-x ]]
+- [Windows](#windows)
+- [Linux](#ubuntuwasta-linux)
+- [Mac OS X](#mac-os-x)
 
 ## Windows
 
