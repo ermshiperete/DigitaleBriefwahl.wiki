@@ -12,3 +12,5 @@ sowie des leeren Stimmzettels und öffentlichen Schlüssels (beides für die man
 die an eine Email angehängt werden sollten.
 
 Es empfiehlt sich, die Wahl durch Ausführen der .wahl-Datei zu testen.
+
+[[ Weiter mit: Durchführung der Wahl | Durchführung der Wahl ]]
