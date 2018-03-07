@@ -1,5 +1,5 @@
 Der Stimmberechtigte erhält eine Datei mit der Endung `.wahl`, z.B. `Vereinswahlen_2018.wahl`.
-Sofern der [[ Launcher | Installation ]] installiert ist, kann die Datei einfach durch Doppelklick
+Sofern der [[ Launcher installiert | Installation ]] ist, kann die Datei einfach durch Doppelklick
 geöffnet werden. Das Programmfenster zeigt die aktuellen Wahlen als Tabs an.
 
 Jeder Tab enthält die für diese Wahl möglichen Kandidaten. Mittels des Weiter- bzw. Zurück-Buttons
@@ -15,3 +15,5 @@ Meldung angezeigt.
 
 Ebenfalls ist es möglich, den öffentlichen Schlüssel des Wahlausschusses abzuspeichern. Auch hier kann
 das Verzeichnis ausgewählt werden und der Dateiname wird in einer Meldung angezeigt.
+
+[[ Weiter mit: Manuelle Verschlüsselung des Stimmzettels | Manuelle-Verschlüsselung-des-Stimmzettels ]]
