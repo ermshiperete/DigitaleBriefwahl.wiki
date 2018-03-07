@@ -15,7 +15,7 @@
 * Die Verwaltung nimmt die Email in Empfang, prüft die Wahlberechtigung des Absenders und speichert den
   verschlüsselten Anhang in einem Verzeichnis ab, auf das der Wahlausschuss Zugriff hat.
 
-[[ Weiter mit: Installation | Installation ]]
-
   Dabei ist es wichtig, dass der von der Digitalen Briefwahl Anwendung erzeugte zufällige Dateiname beibehalten wird,
   damit eine Zuordnung zwischen Stimmzettel und Wähler nicht möglich ist.
+
+[[ Weiter mit: Installation | Installation ]]
