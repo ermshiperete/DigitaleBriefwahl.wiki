@@ -9,16 +9,9 @@ Anschliessend wird der Stimmzettel mit dem öffentlichen Schlüssel des Wahlauss
 und eine Email vorbereitet, die den verschlüsselten Stimmzettel als Anhang enthält. Der Dateiname des
 verschlüsselten Stimmzettels ist zufällig um eine Zuordnung zu einer Person zu erschweren.
 
-Über das Menü ist es möglich, einen unverschlüsselten ausgefüllten Stimmzettel abzuspeichern. Dabei wird der Stimmzettel im temporären Verzeichnis abgespeichert. Der Dateiname wird in einer Meldung angezeigt.
+Über das Menü ist es möglich, einen unverschlüsselten ausgefüllten Stimmzettel abzuspeichern. Dabei kann
+das Verzeichnis gewählt werden, in dem der Stimmzettel abgespeichert wird. Der Dateiname wird in einer
+Meldung angezeigt.
 
-Ebenfalls ist es möglich, den öffentlichen Schlüssel des Wahlausschusses abzuspeichern. Der Dateiname wird ebenfalls in einer Meldung angezeigt.
-
-## Linux
-
-Um die Anwendung unter Linux aufzurufen, muss [Mono](http://www.mono-project.com/download/) auf dem Rechner installiert sein. Die Datei `Wahl.exe` abspeichern (z.B. in `/tmp`) und anschliessend in einem Terminalfenster folgendes Kommando eingeben:
-
-    mono --debug /tmp/Wahl.exe
-
-## Mac OSX
-
-Theoretisch ist die Anwendung auch unter OSX lauffähig, sofern [Mono](http://www.mono-project.com/download/) installiert ist. Allerdings konnte das mangels zur Verfügung stehender Hardware nicht getestet werden. Die notwendigen Schritte dürften denen von Linux entsprechen.
+Ebenfalls ist es möglich, den öffentlichen Schlüssel des Wahlausschusses abzuspeichern. Auch hier kann
+das Verzeichnis ausgewählt werden und der Dateiname wird in einer Meldung angezeigt.

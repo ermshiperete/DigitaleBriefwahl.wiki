@@ -13,19 +13,21 @@ Diese Seite gibt einen Überblick über den Ablauf einer Wahl und die dabei bete
 ### [[ Vorbereitung | Vorbereitung-der-Wahl ]]
 
 * Der **Wahlausschuss** erstellt ein [[GPG Schlüsselpaar|Vorbereitung-der-Wahl ]] sowie den Stimmzettel (`wahl.ini`).
-  Der öffentliche Schlüssel wird zusammen mit der `wahl.ini`-Datei und den Binärdateien zur `Wahl.exe`
-  zusammengepackt. Der private Schlüssel wird an einem sicheren Ort verwahrt, auf den nur der Wahlausschuss Zugriff
-  hat.
+  Der öffentliche Schlüssel wird zusammen mit der `wahl.ini`-Datei und den Binärdateien in eine Datei mit der Endung
+  `.wahl` zusammengepackt. Der private Schlüssel wird an einem sicheren Ort verwahrt, auf den nur der Wahlausschuss
+  Zugriff hat.
 
-* Der **Wahlausschuss** übergibt die Datei `Wahl.exe` an die Verwaltung.
+* Der **Wahlausschuss** übergibt die .wahl-Datei, einen leeren Stimmzettel und den öffentlichen Schlüssel an die Verwaltung.
 
 ### [[ Durchführung | Durchführung-der-Wahl ]]
 
-* Die **Verwaltung** verschickt die Wahlbenachrichtigung zusammen mit der `Wahl.exe` an alle Wahlberechtigten.
+* Die **Verwaltung** verschickt die Wahlbenachrichtigung zusammen mit der .wahl-Datei, dem leeren Stimmzettel und
+  dem öffentlichen Schlüssel an alle Wahlberechtigten. Die letzten beiden Dateien werden für die manuelle
+  Verschlüsselung benötigt.
 
-* Der **Wahlberechtigte** [[ ruft die Datei Wahl.exe | Bedienung-der-Digitalen-Briefwahl-Anwendung ]] auf, füllt den Stimmzettel aus und verschlüsselte den ausgefüllten
-  Stimmzettel mittels des öffentlichen Schlüssels des Wahlausschusses. Die so erzeugte Datei wird als Email-Anhang an 
-  die Verwaltung geschickt.
+* Der **Wahlberechtigte** [[ öffnet die .wahl-Datei | Bedienung-der-Digitalen-Briefwahl-Anwendung ]], füllt den Stimmzettel
+  aus und verschlüsselte den ausgefüllten Stimmzettel mittels des öffentlichen Schlüssels des Wahlausschusses. Die so erzeugte
+  Datei wird als Email-Anhang an die Verwaltung geschickt.
 
 * Die **Verwaltung** nimmt die Email in Empfang, prüft die Wahlberechtigung des Absenders und speichert den
   verschlüsselten Anhang in einem Verzeichnis ab, auf das der Wahlausschuss Zugriff hat. Da die Digitale Briefwahl

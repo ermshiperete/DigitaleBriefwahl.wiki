@@ -8,7 +8,9 @@ In gpg4win erfolgt das Entschlüsseln mittels des Menüpunkts File > Decrypt/Ver
 
     gpg --decrypt-files *.pgp
 
-Auf der Kommandozeile ist es nicht ohne weiteres möglich, ein Verzeichnis für die entschlüsselten Stimmzettel anzugeben. Eine möglicher Workaround wäre, die verschlüsselten Dateien in das Ausgabeverzeichnis zu kopieren, dann dort zu entschlüsseln und anschließend alle *.pgp-Dateien zu löschen.
+Auf der Kommandozeile ist es nicht ohne weiteres möglich, ein Verzeichnis für die entschlüsselten Stimmzettel anzugeben.
+Eine möglicher Workaround wäre, die verschlüsselten Dateien in das Ausgabeverzeichnis zu kopieren, dann dort zu entschlüsseln
+und anschließend alle *.pgp-Dateien zu löschen.
 
 ## Auszählen der Stimmen
 

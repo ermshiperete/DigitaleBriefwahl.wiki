@@ -1,14 +1,14 @@
 Die Digitale Briefwahl-Anwendung besteht aus zwei Teilen: 
 
 - einem Launcher, der einmalig installiert werden muss,
-- sowie dem Stimmzettel, der per Email verschickt wird und vom Launcher geöffnet wird.
+- sowie dem Stimmzettel (Datei mit der Endung `.wahl`), der per Email verschickt wird und vom Launcher geöffnet wird.
 
 Die Installation ist abhängig vom verwendeten Betriebssystem:
 
 ## Windows
 
-Auf der [GitHub Release-Seite](https://github.com/ermshiperete/DigitaleBriefwahl/releases) die neueste Version
-des Launchers herunterladen (DigitaleBriefwahl.Launcher-*-Setup.exe, also z.B. DigitaleBriefwahl.Launcher-0.2.0-Setup.exe)
+Auf der [GitHub Release-Seite](https://github.com/ermshiperete/DigitaleBriefwahl/releases/latest) die neueste Version
+des Launchers herunterladen (`DigitaleBriefwahl.Launcher-*-Setup.exe`, also z.B. `DigitaleBriefwahl.Launcher-0.2.0-Setup.exe`)
 und ausführen. Die Installation erfolgt in einem schwarzen Terminal-Fenster, das nach der Installation mittels
 der "Return"-Taste geschlossen werden kann.
 
@@ -27,22 +27,29 @@ sudo apd-get install digitale-briefwahl
 ```
 
 Die Digitale Briefwahl benötigt ein aktuelles Mono. Falls das nicht bereits auf dem System installiert ist (z.B. weil
-andere SIL Software installiert ist), muss noch das SIL package repository installiert werden. Dazu den Anweisungen
+bereits andere SIL Software installiert ist), muss noch das SIL package repository installiert werden. Dazu den Anweisungen
 unter http://packages.sil.org/ folgen.
 
 ### Andere Linux-Distributionen
 
 Unter dem [Launchpad-Link](https://launchpad.net/~ermshiperete/+archive/ubuntu/digitale-briefwahl) sind Pakete im
-*.deb-Format verfügbar. Es gibt verschiedene Tools, die diese in andere Format konvertieren können. Andernfalls
-sind die *.deb-Dateien im Prinzip einfach Zip-Dateien, die entpackt werden können. Allerdings müssen dann die
+`*.deb`-Format verfügbar. Es gibt verschiedene Tools, die diese in andere Format konvertieren können. Andernfalls
+sind die `*.deb`-Dateien im Prinzip einfach Zip-Dateien, die entpackt werden können. Allerdings müssen dann die
 Abhängigkeiten von Hand installiert werden: es muss ein Mono > 5 installiert sein
 (http://www.mono-project.com/download/stable/).
 
 ## Mac OS X
 
-Auf der [GitHub Release-Seite](https://github.com/ermshiperete/DigitaleBriefwahl/releases) die neueste Version des Launchers herunterladen
-(DigitaleBriefwahl.Launcher.Mac-*.pkg, z.B. DigitaleBriefwahl.Launcher.Mac-0.2.1.pkg). Anschließend im Kontext-Menü der Datei (Ctrl-Klick)
+Auf der [GitHub Release-Seite](https://github.com/ermshiperete/DigitaleBriefwahl/releases/latest) die neueste Version des Launchers herunterladen
+(`DigitaleBriefwahl.Launcher.Mac-*.pkg`, also z.B. `DigitaleBriefwahl.Launcher.Mac-0.2.3.pkg`). Anschließend im Kontext-Menü der Datei (Ctrl-Klick)
 "Open" auswählen. Dies öffnet eine Warnung weil der Launcher nicht signiert ist. Mittels des "Open"-Buttons kann das Installationsprogramm
 für den Launcher jedoch gestart werden.
 
 [[ img/MacInstaller.png ]]
+
+Außerdem muss das [Mono Framework](http://www.mono-project.com/download/stable/) (Version > 5) installiert sein bzw. werden.
+
+**ACHTUNG:** Falls das Mono Framework nicht installiert ist, kommt beim Aufruf der Digitalen Briefwahl
+eine Meldung, die die Möglichkeit zum Herunterladen gibt. Allerdings funktioniert der dabei hinterlegte
+Link nicht, es öffnet sich ein Browser-Fenster mit einer Fehlermeldung. Deshalb bitte das Mono Framework
+von http://www.mono-project.com/download/stable/ herunterladen und installieren!

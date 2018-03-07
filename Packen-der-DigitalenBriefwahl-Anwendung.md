@@ -1,7 +1,14 @@
-Nachdem die Schlüssel erzeugt sowie die `wahl.ini` erstellt wurde, kann die DigitaleBriefwahl-Anwendung gepackt und an die Wahlberechtigten verschickt werden.
+Nachdem die Schlüssel erzeugt sowie die `wahl.ini` erstellt wurde, kann die DigitaleBriefwahl-Anwendung
+gepackt und an die Wahlberechtigten verschickt werden.
 
-Dazu muss die Datei mit dem öffentlichen Schlüssel sowie die `wahl.ini` in das Verzeichnis mit den Binärdateien kopiert werden. Anschliessend die Datei `Packer.exe` aufrufen. Diese Anwendung erstellt eine ausführbare Datei `Wahl.exe`, die alles enthält, was zum Ausführen der Digitalen Briefwahl notwendig ist.
+Dazu muss die Datei mit dem öffentlichen Schlüssel sowie die `wahl.ini` in das Verzeichnis mit den Binärdateien
+kopiert werden. Anschliessend die Datei `Packer.exe` aufrufen. Diese Anwendung erstellt eine .wahl-Datei, die alles
+enthält, was zum Ausführen der Digitalen Briefwahl notwendig ist. Der dabei erzeugte Dateinamen richtet sich nach
+dem Titel der Wahlen, also z.B. `Vereinswahlen_2018.wahl`
 
-Die Datei `Wahl.exe` kann nun an die Wahlberechtigten verschickt werden.
+Die .wahl-Datei kann nun an die Wahlberechtigten verschickt werden. Die `Packer.exe` versucht, die notwendigen
+Dateien als Anhang an eine Email anzuhängen. Falls das scheitert werden zusätzlich die Dateinamen der .wahl-Datei
+sowie des leeren Stimmzettels und öffentlichen Schlüssels (beides für die manuelle Verschlüsselung) angezeigt,
+die an eine Email angehängt werden sollten.
 
-Es empfiehlt sich, die `Wahl.exe` zu testen, indem sie in ein temporäres Verzeichnis kopiert und dann ausgeführt wird. Außerdem sollte aus der `Wahl.exe` heraus ein leerer Stimmzettel sowie der öffentliche Schlüssel geschrieben werden. Diese beiden Dateien sollten zusammen mit der `Wahl.exe` an die Wahlberechtigten verschickt werden, um eine Beteiligung an der Wahl auch ohne den Aufruf von `Wahl.exe` zu ermöglichen.
+Es empfiehlt sich, die Wahl durch ausführen der .wahl-Datei zu testen.
