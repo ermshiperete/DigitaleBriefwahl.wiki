@@ -5,6 +5,10 @@ Die Digitale Briefwahl-Anwendung besteht aus zwei Teilen:
 
 Die Installation ist abhängig vom verwendeten Betriebssystem:
 
+- [[ Windows | #windows ]]
+- [[ Linux | #ubuntuwasta-linux ]]
+- [[ Mac OS X | #mac-os-x ]]
+
 ## Windows
 
 Auf der [GitHub Release-Seite](https://github.com/ermshiperete/DigitaleBriefwahl/releases/latest) die neueste Version
@@ -53,3 +57,5 @@ Außerdem muss das [Mono Framework](http://www.mono-project.com/download/stable/
 eine Meldung, die die Möglichkeit zum Herunterladen gibt. Allerdings funktioniert der dabei hinterlegte
 Link nicht, es öffnet sich ein Browser-Fenster mit einer Fehlermeldung. Deshalb bitte das Mono Framework
 von http://www.mono-project.com/download/stable/ herunterladen und installieren!
+
+[[ Weiter mit: Bedienung der Digitalen Briefwahl Anwendung | Bedienung-der-Digitalen-Briefwahl-Anwendung ]]
