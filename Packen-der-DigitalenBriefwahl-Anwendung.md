@@ -11,4 +11,4 @@ Dateien als Anhang an eine Email anzuhängen. Falls das scheitert werden zusätz
 sowie des leeren Stimmzettels und öffentlichen Schlüssels (beides für die manuelle Verschlüsselung) angezeigt,
 die an eine Email angehängt werden sollten.
 
-Es empfiehlt sich, die Wahl durch ausführen der .wahl-Datei zu testen.
+Es empfiehlt sich, die Wahl durch Ausführen der .wahl-Datei zu testen.
