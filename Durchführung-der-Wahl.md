@@ -5,6 +5,9 @@
   werden - letztere für diejenigen Personen, die den Stimmzettel
   [[ manuell verschlüsseln | Manuelle-Verschlüsselung-des-Stimmzettels ]] wollen.
 
+  **Hinweis 2:** Bitte in der Email einen Link auf das [Wiki](https://github.com/ermshiperete/DigitaleBriefwahl/wiki/Installation)
+  einfügen, damit die Wähler bei Problemen erst einmal dort nach Hilfe suchen können.
+
 * Der Wahlberechtigte [[ installiert | Installation ]] einmalig die Launcher-Anwendung. Dies kann schon vor
   der eigentlich Wahl geschehen.
 

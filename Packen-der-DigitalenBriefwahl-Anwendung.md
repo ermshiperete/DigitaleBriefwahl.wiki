@@ -11,6 +11,9 @@ Dateien als Anhang an eine Email anzuhängen. Falls das scheitert werden zusätz
 sowie des leeren Stimmzettels und öffentlichen Schlüssels (beides für die manuelle Verschlüsselung) angezeigt,
 die an eine Email angehängt werden sollten.
 
+  **Hinweis:** Bitte in der Email einen Link auf das [Wiki](https://github.com/ermshiperete/DigitaleBriefwahl/wiki/Installation)
+  einfügen, damit die Wähler bei Problemen erst einmal dort nach Hilfe suchen können.
+
 Es empfiehlt sich, die Wahl durch Ausführen der .wahl-Datei zu testen.
 
 [[ Weiter mit: Durchführung der Wahl | Durchführung der Wahl ]]
