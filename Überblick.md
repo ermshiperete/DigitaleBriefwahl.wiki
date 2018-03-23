@@ -17,15 +17,18 @@ Diese Seite gibt einen Überblick über den Ablauf einer Wahl und die dabei bete
   `.wahl` zusammengepackt. Der private Schlüssel wird an einem sicheren Ort verwahrt, auf den nur der Wahlausschuss
   Zugriff hat.
 
-* Der **Wahlausschuss** übergibt die .wahl-Datei, einen leeren Stimmzettel und den öffentlichen Schlüssel an die Verwaltung.
+* Die .wahl-Datei wird auf einen Webserver geladen, so dass sie aus dem Internet heruntergeladen werden kann. Die
+  Download-URL wird in eine Datei mit der Endung `.wahlurl` geschrieben.
+
+* Der **Wahlausschuss** übergibt die .wahlurl-Datei, einen leeren Stimmzettel und den öffentlichen Schlüssel an die Verwaltung.
 
 ### [[ Durchführung | Durchführung-der-Wahl ]]
 
-* Die **Verwaltung** verschickt die Wahlbenachrichtigung zusammen mit der .wahl-Datei, dem leeren Stimmzettel und
+* Die **Verwaltung** verschickt die Wahlbenachrichtigung zusammen mit der .wahlurl-Datei, dem leeren Stimmzettel und
   dem öffentlichen Schlüssel an alle Wahlberechtigten. Die letzten beiden Dateien werden für die manuelle
   Verschlüsselung benötigt.
 
-* Der **Wahlberechtigte** [[ öffnet die .wahl-Datei | Bedienung-der-Digitalen-Briefwahl-Anwendung ]], füllt den Stimmzettel
+* Der **Wahlberechtigte** [[ öffnet die .wahlurl-Datei | Bedienung-der-Digitalen-Briefwahl-Anwendung ]], füllt den Stimmzettel
   aus und verschlüsselte den ausgefüllten Stimmzettel mittels des öffentlichen Schlüssels des Wahlausschusses. Die so erzeugte
   Datei wird als Email-Anhang an die Verwaltung geschickt.
 

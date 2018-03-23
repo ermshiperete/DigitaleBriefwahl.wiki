@@ -1,4 +1,4 @@
-Der Stimmzettel kann entweder in der Digitalen Briefwahl-Anwendung (die durch Öffnen der .wahl-Datei
+Der Stimmzettel kann entweder in der Digitalen Briefwahl-Anwendung (die durch Öffnen der .wahlurl-Datei
 gestartet werden kann) ausgefüllt und dann abgespeichert werden, oder direkt der Stimmzettel aus der
 Email ausgefüllt werden. Dabei bitte die Reihenfolge der Kandidaten nicht ändern, sondern einfach die
 der Reihenfolge entsprechende Nummer vor den Kandidaten schreiben. Z.B.
@@ -37,7 +37,7 @@ der Reihenfolge entsprechende Nummer vor den Kandidaten schreiben. Z.B.
 **Hinweis:** Damit aus dem (verschlüsselten) Stimmzettel nicht auf den Wähler geschlossen werden kann,
 sollten keine sonstigen Änderungen an der Stimmzetteldatei vorgenommen werden, d.h. es sollte darauf
 geachtet werden, dass keine zusätzlichen (Leer-)Zeichen eingefügt oder gelöscht werden. Allerdings
-sollte die sich am Ende des Stimmzettels befindliche Zufallszahl unter Beibhaltung der Länge
+sollte die sich am Ende des Stimmzettels befindliche Zufallszahl unter Beibehaltung der Länge
 abgeändert werden.
 
 Mittels der unverschlüsselten Stimmzetteldatei sowie der Datei mit dem öffentlichen Schlüssel des Wahlausschusses

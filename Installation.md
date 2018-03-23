@@ -1,7 +1,10 @@
-Die Digitale Briefwahl-Anwendung besteht aus zwei Teilen: 
+Die Digitale Briefwahl-Anwendung besteht aus mehreren Teilen:
 
 - einem Launcher, der einmalig installiert werden muss,
-- sowie dem Stimmzettel (Datei mit der Endung `.wahl`), der per Email verschickt wird und vom Launcher geöffnet wird.
+- einer Datei mit der Endung `.wahlurl`, die die URL enthält, unter der der Stimmzettel heruntergeladen werden kann,
+- sowie dem eigentlichen Stimmzettel (Datei mit der Endung `.wahl`).
+
+Die `.wahlurl`-Datei kann als Anhang einer Email verschickt werden.
 
 Die Installation ist abhängig vom verwendeten Betriebssystem:
 
@@ -35,7 +38,9 @@ bereits andere SIL Software installiert ist), muss noch das SIL package reposito
 unter http://packages.sil.org/ folgen.
 
 **Hinweis:** Falls später beim Abschicken des Wahlzettels eine Fehlermeldung kommt, dass Thunderbird bereits
-ausgeführt wird, kann man versuchen, das Default Email-Programm neu zu setzten: In den System-Einstellungen die Kategorie _Details_ wählen, dann im Tab _Default Applications_ unter Email "Thunderbird Email" auswählen (selbst wenn das der einzige verfügbare Eintrag ist). In mindestens einem Fall hat das geholfen.
+ausgeführt wird, kann man versuchen, das Default Email-Programm neu zu setzten: In den System-Einstellungen die Kategorie
+_Details_ wählen, dann im Tab _Default Applications_ unter Email "Thunderbird Email" auswählen (selbst wenn das der einzige
+verfügbare Eintrag ist). In mindestens einem Fall hat das geholfen.
 
 ### Andere Linux-Distributionen
 

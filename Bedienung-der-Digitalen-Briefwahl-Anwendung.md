@@ -1,6 +1,7 @@
-Der Stimmberechtigte erhält eine Datei mit der Endung `.wahl`, z.B. `Vereinswahlen_2018.wahl`.
+Der Stimmberechtigte erhält eine Datei mit der Endung `.wahlurl`, z.B. `Vereinswahlen_2018.wahlurl`.
 Sofern der [[ Launcher installiert | Installation ]] ist, kann die Datei einfach durch Doppelklick
-geöffnet werden. Das Programmfenster zeigt die aktuellen Wahlen als Tabs an.
+geöffnet werden. Dabei wird zunächst der eigentliche Stimmzettel aus dem Internet heruntergeladen und
+anschließend aufgerufen. Das Programmfenster zeigt die aktuellen Wahlen als Tabs an.
 
 Jeder Tab enthält die für diese Wahl möglichen Kandidaten. Mittels des Weiter- bzw. Zurück-Buttons
 kann zwischen den Tabs gewechselt werden. Auf der letzten Tab-Seite kann mit Hilfe des Abschicken-Buttons
