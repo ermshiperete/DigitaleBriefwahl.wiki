@@ -1,7 +1,7 @@
 Der Stimmzettel wird durch eine Datei `wahl.ini` definiert
 (_Achtung: Kleinschreibung des Dateinamens ist notwendig, damit die Digitale Briefwahl auch unter Linux funktioniert_).
 Diese besteht aus verschiedenen Abschnitten, die die einzelnen Wahlen sowie die Kandidaten und die Anzahl
-der zuvergebenden Stimmen beschreiben.
+der zu vergebenden Stimmen beschreiben.
 
 	[Wahlen]
 	Titel=Vereinswahlen 2017
