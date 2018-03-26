@@ -15,7 +15,7 @@ Die Installation des Launchers ist abhängig vom verwendeten Betriebssystem:
 ## Windows
 
 Auf der [GitHub Release-Seite](https://github.com/ermshiperete/DigitaleBriefwahl/releases/latest) die neueste Version
-des Launchers herunterladen (`DigitaleBriefwahl.Launcher-*-Setup.exe`, also z.B. `DigitaleBriefwahl.Launcher-0.2.0-Setup.exe`)
+des Launchers herunterladen (`DigitaleBriefwahl.Launcher-*-Setup.exe`, also z.B. `DigitaleBriefwahl.Launcher-0.3.2-Setup.exe`)
 und ausführen. Die Installation erfolgt in einem schwarzen Terminal-Fenster, das nach der Installation mittels
 der "Return"-Taste geschlossen werden kann.
 
