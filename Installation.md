@@ -53,7 +53,7 @@ Abhängigkeiten von Hand installiert werden: es muss ein Mono > 5 installiert se
 ## Mac OS X
 
 Auf der [GitHub Release-Seite](https://github.com/ermshiperete/DigitaleBriefwahl/releases/latest) die neueste Version des Launchers herunterladen
-(`DigitaleBriefwahl.Launcher.Mac-*.pkg`, also z.B. `DigitaleBriefwahl.Launcher.Mac-0.2.3.pkg`). Anschließend im Kontext-Menü der Datei (Ctrl-Klick)
+(`DigitaleBriefwahl.Launcher.Mac-*.pkg`, also z.B. `DigitaleBriefwahl.Launcher.Mac-0.3.2.pkg`). Anschließend im Kontext-Menü der Datei (Ctrl-Klick)
 "Open" auswählen. Dies öffnet eine Warnung weil der Launcher nicht signiert ist. Mittels des "Open"-Buttons kann das Installationsprogramm
 für den Launcher jedoch gestart werden.
 
