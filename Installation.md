@@ -1,12 +1,12 @@
 Die Digitale Briefwahl-Anwendung besteht aus mehreren Teilen:
 
-- einem Launcher, der einmalig installiert werden muss,
+- einem Launcher, der vom Wähler einmalig installiert werden muss,
 - einer Datei mit der Endung `.wahlurl`, die die URL enthält, unter der der Stimmzettel heruntergeladen werden kann,
 - sowie dem eigentlichen Stimmzettel (Datei mit der Endung `.wahl`).
 
 Die `.wahlurl`-Datei kann als Anhang einer Email verschickt werden.
 
-Die Installation ist abhängig vom verwendeten Betriebssystem:
+Die Installation des Launchers ist abhängig vom verwendeten Betriebssystem:
 
 - [Windows](#windows)
 - [Linux](#ubuntuwasta-linux)
