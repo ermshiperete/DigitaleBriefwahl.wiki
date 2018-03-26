@@ -66,4 +66,4 @@ eine Meldung, die die Möglichkeit zum Herunterladen gibt. Allerdings funktionie
 Link nicht, es öffnet sich ein Browser-Fenster mit einer Fehlermeldung. Deshalb bitte das Mono Framework
 von http://www.mono-project.com/download/stable/ herunterladen und installieren!
 
-[[ Weiter mit: Bedienung der Digitalen Briefwahl Anwendung | Bedienung-der-Digitalen-Briefwahl-Anwendung ]]
+Weiter mit: [[ Bedienung der Digitalen Briefwahl Anwendung | Bedienung-der-Digitalen-Briefwahl-Anwendung ]]
