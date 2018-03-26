@@ -8,7 +8,7 @@ kann zwischen den Tabs gewechselt werden. Auf der letzten Tab-Seite kann mit Hil
 die Wahl abgeschlossen werden. Dabei wird geprüft, dass die Anzahl der abgegebenen Stimmen korrekt ist.
 Anschliessend wird der Stimmzettel mit dem öffentlichen Schlüssel des Wahlausschusses verschlüsselt
 und eine Email vorbereitet, die den verschlüsselten Stimmzettel als Anhang enthält. Der Dateiname des
-verschlüsselten Stimmzettels ist zufällig um eine Zuordnung zu einer Person zu erschweren.
+verschlüsselten Stimmzettels ist zufällig, um eine Zuordnung zu einer Person zu erschweren.
 
 Über das Menü ist es möglich, einen unverschlüsselten ausgefüllten Stimmzettel abzuspeichern. Dabei kann
 das Verzeichnis gewählt werden, in dem der Stimmzettel abgespeichert wird. Der Dateiname wird in einer
