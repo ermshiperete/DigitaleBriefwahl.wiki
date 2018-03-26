@@ -4,7 +4,7 @@ Die Digitale Briefwahl-Anwendung besteht aus mehreren Teilen:
 - einer Datei mit der Endung `.wahlurl`, die die URL enthält, unter der der Stimmzettel heruntergeladen werden kann,
 - sowie dem eigentlichen Stimmzettel (Datei mit der Endung `.wahl`).
 
-Die `.wahlurl`-Datei kann als Anhang einer Email verschickt werden.
+Die `.wahlurl`-Datei kann vom Wahlausschuss als Anhang einer Email verschickt werden.
 
 Die Installation des Launchers ist abhängig vom verwendeten Betriebssystem:
 
