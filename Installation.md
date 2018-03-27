@@ -27,7 +27,7 @@ Unter https://launchpad.net/~ermshiperete/+archive/ubuntu/digitale-briefwahl ist
 Dazu muss zuerst das Launchpad PPA zum System hinzugefügt werden. Anschliessend kann der Briefwahl-Launcher
 installiert werden. Dazu die folgenden Befehle in einem Terminalfenster ausführen:
 
-```
+``` Shell
 sudo add-apt-repository ppa:ermshiperete/digitale-briefwahl
 sudo apt-get update
 sudo apd-get install digitale-briefwahl
