@@ -1,10 +1,12 @@
-# Kurzanleitung für die Installation
+# Kurzanleitung
 
 Eine ausführliche Anleitung mit weiterführenden Erklärungen findet sich im [Wiki](https://github.com/ermshiperete/DigitaleBriefwahl/wiki/Installation).
 
 ## Windows
 
 [Setup-Programm](https://github.com/ermshiperete/DigitaleBriefwahl/releases/latest/DigitaleBriefwahl.Launcher-0.3.2-Setup.exe) herunterladen und ausführen.
+
+Anschließend die `.wahlurl`-Datei doppelklicken.
 
 ## Mac OS X
 
@@ -20,6 +22,8 @@ Außerdem muss das [Mono Framework](http://www.mono-project.com/download/stable/
 eine Meldung, die die Möglichkeit zum Herunterladen gibt. Allerdings funktioniert der dabei hinterlegte
 Link nicht, es öffnet sich ein Browser-Fenster mit einer Fehlermeldung. Deshalb bitte das Mono Framework
 von http://www.mono-project.com/download/stable/ herunterladen und installieren!
+
+Anschließend die `.wahlurl`-Datei ausführen.
 
 ## Linux
 
