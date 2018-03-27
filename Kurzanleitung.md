@@ -6,7 +6,8 @@ Eine ausführliche Anleitung mit weiterführenden Erklärungen findet sich im [W
 
 [Setup-Programm](https://github.com/ermshiperete/DigitaleBriefwahl/releases/latest/DigitaleBriefwahl.Launcher-0.3.2-Setup.exe) herunterladen und ausführen.
 
-Anschließend die `.wahlurl`-Datei doppelklicken.
+Dann die `.wahlurl`-Datei aus der Email auf der Festplatte speichern, doppelklicken und den
+Stimmzettel Tab für Tab per "Weiter" ausfüllen und am Ende "abschicken".
 
 ## Mac OS X
 
@@ -23,7 +24,8 @@ eine Meldung, die die Möglichkeit zum Herunterladen gibt. Allerdings funktionie
 Link nicht, es öffnet sich ein Browser-Fenster mit einer Fehlermeldung. Deshalb bitte das Mono Framework
 von http://www.mono-project.com/download/stable/ herunterladen und installieren!
 
-Anschließend die `.wahlurl`-Datei ausführen.
+Dann die `.wahlurl`-Datei aus der Email auf der Festplatte speichern, ausführen und den
+Stimmzettel Tab für Tab per "Weiter" ausfüllen und am Ende "abschicken".
 
 ## Linux
 
