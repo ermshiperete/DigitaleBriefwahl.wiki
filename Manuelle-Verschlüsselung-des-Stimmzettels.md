@@ -1,4 +1,11 @@
-Der Stimmzettel kann entweder in der Digitalen Briefwahl-Anwendung (die durch Öffnen der .wahlurl-Datei
+## Voraussetzungen
+
+Bevor der Stimmzettel manuell verschlüsselt werden kann, muss GPG installiert werden. Unter Windows
+empfiehlt sich z.B. die Installation von [Gpg4win](https://www.gpg4win.org).
+
+## Manuelle Verschlüsselung
+
+Der Stimmzettel kann entweder in der Digitalen Briefwahl-Anwendung (die durch Öffnen der `.wahlurl`-Datei
 gestartet werden kann) ausgefüllt und dann abgespeichert werden, oder direkt der Stimmzettel aus der
 Email ausgefüllt werden. Dabei bitte die Reihenfolge der Kandidaten nicht ändern, sondern einfach die
 der Reihenfolge entsprechende Nummer vor den Kandidaten schreiben. Z.B.
@@ -42,7 +49,8 @@ abgeändert werden.
 
 Mittels der unverschlüsselten Stimmzetteldatei sowie der Datei mit dem öffentlichen Schlüssel des Wahlausschusses
 ist es möglich, die Verschlüsselung des Stimmzettels selbst vorzunehmen. Dafür muss erst der öffentliche Schlüssel
-des Wahlausschusses in GPG importiert werden:
+des Wahlausschusses in GPG importiert werden. Die folgenden Befehle bitte im Terminal-Fenster
+(Eingabeaufforderung) ausführen:
 
      gpg --import Vereinswahlen_2018_13D30BFB8207E55E.asc
 
@@ -64,7 +72,7 @@ Die unverschlüsselte Stimmzetteldatei (im Beispiel oben `Vereinswahlen_2018_d82
 entweder in der Digitalen Briefwahl-Anwendung ausgefüllt und dann abgespeichert werden, oder ein leerer Stimmzettel
 erzeugt werden. Ebenso wird in den meisten Fällen ein leerer Stimmzettel zusammen mit der .wahl-Datei verschickt werden,
 der in einem Texteditor bearbeitet und abgespeichert werden kann. Dabei sollte die Zufallszahl im Dateinamen
-(`4f05348dfc3c4c0eabf18ee4c4637ba3` im Beispiel) auf einen beliebigen zufälligen Wert geändert werden, um die Zuordnung
+(`d82dbdda091a4906a1ae681fecb75dca` im Beispiel) auf einen beliebigen zufälligen Wert geändert werden, um die Zuordnung
 zwischen Stimmzettel und Wähler zu erschweren. Wenn die (ausgefüllte oder leere) Stimmzetteldatei aus der Digitalen
 Briefwahl-Anwendung heraus abgespeichert wurde, erhält sie automatisch einen zufälligen Namen.
 
