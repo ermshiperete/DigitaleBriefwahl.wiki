@@ -8,9 +8,11 @@
 
 [[ Durchführung der Wahl | Durchführung-der-Wahl ]]
 
+* [[ Kurzanleitung ]]
 * [[ Installation ]]
 * [[ Bedienung der Anwendung | Bedienung-der-Digitalen-Briefwahl-Anwendung ]]
 * [[ Manuelle Verschlüsselung des Stimmzettels | Manuelle-Verschlüsselung-des-Stimmzettels ]]
+* [[ Offline Nutzung | Offline-Nutzung ]]
 
 [[ Auszählung der Stimmzettel | Auszählung-der-Stimmzettel ]]
 
