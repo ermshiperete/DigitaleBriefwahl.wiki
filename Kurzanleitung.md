@@ -4,7 +4,7 @@ Eine ausführliche Anleitung mit weiterführenden Erklärungen findet sich im [W
 
 ## Windows
 
-[Setup-Programm](https://github.com/ermshiperete/DigitaleBriefwahl/releases/latest/DigitaleBriefwahl.Launcher-0.3.3-Setup.exe) herunterladen und ausführen.
+[Setup-Programm](https://github.com/ermshiperete/DigitaleBriefwahl/releases/download/v0.3.3/DigitaleBriefwahl.Launcher-0.3.3-Setup.exe) herunterladen und ausführen.
 
 Dann die `.wahlurl`-Datei aus der Email auf der Festplatte speichern, doppelklicken und den
 Stimmzettel Tab für Tab per "Weiter" ausfüllen und am Ende "abschicken".
