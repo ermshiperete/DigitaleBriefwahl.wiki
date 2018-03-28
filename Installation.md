@@ -30,7 +30,7 @@ installiert werden. Dazu die folgenden Befehle in einem Terminalfenster ausführ
 ``` Shell
 sudo add-apt-repository ppa:ermshiperete/digitale-briefwahl
 sudo apt-get update
-sudo apd-get install digitale-briefwahl
+sudo apt-get install digitale-briefwahl
 ```
 
 Die Digitale Briefwahl benötigt ein aktuelles Mono. Falls das nicht bereits auf dem System installiert ist (z.B. weil
