@@ -34,8 +34,8 @@ sudo apt-get install digitale-briefwahl
 ```
 
 Die Digitale Briefwahl benötigt ein aktuelles Mono. Falls das nicht bereits auf dem System installiert ist (z.B. weil
-bereits andere SIL Software installiert ist), muss noch das SIL package repository installiert werden. Dazu den Anweisungen
-unter http://packages.sil.org/ folgen.
+bereits andere SIL Software installiert ist), muss noch das SIL package repository installiert werden. Dazu den Anweisungen unter http://packages.sil.org/ folgen (Lediglich der Schritt "Enable access to SIL software" muss ausgeführt werden. Die Installation von Mono erfolgt dann automatisch mit der Installation
+der Digitalen Briefwahl).
 
 **Hinweis:** Falls später beim Abschicken des Wahlzettels eine Fehlermeldung kommt, dass Thunderbird bereits
 ausgeführt wird, kann man versuchen, das Default Email-Programm neu zu setzten: In den System-Einstellungen die Kategorie
