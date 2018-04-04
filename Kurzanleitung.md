@@ -4,14 +4,14 @@ Eine ausführliche Anleitung mit weiterführenden Erklärungen findet sich im [W
 
 ## Windows
 
-[Setup-Programm](https://github.com/ermshiperete/DigitaleBriefwahl/releases/download/v0.3.4/DigitaleBriefwahl.Launcher-0.3.4-Setup.exe) herunterladen und ausführen.
+[Setup-Programm](https://github.com/ermshiperete/DigitaleBriefwahl/releases/download/v1.0.0/DigitaleBriefwahl.Launcher-1.0.0-Setup.exe) herunterladen und ausführen.
 
 Dann die `.wahlurl`-Datei aus der Email auf der Festplatte speichern, doppelklicken und den
 Stimmzettel Tab für Tab per "Weiter" ausfüllen und am Ende "abschicken".
 
 ## Mac OS X
 
-Die neueste Version des [Launchers](https://github.com/ermshiperete/DigitaleBriefwahl/releases/download/v0.3.4/DigitaleBriefwahl.Launcher.Mac-0.3.4.pkg) herunterladen. Anschließend im Kontext-Menü der Datei (Ctrl-Klick)
+Die neueste Version des [Launchers](https://github.com/ermshiperete/DigitaleBriefwahl/releases/download/v1.0.0/DigitaleBriefwahl.Launcher.Mac-1.0.0.pkg) herunterladen. Anschließend im Kontext-Menü der Datei (Ctrl-Klick)
 "Open" auswählen. Dies öffnet eine Warnung weil der Launcher nicht signiert ist. Mittels des "Open"-Buttons kann das Installationsprogramm
 für den Launcher jedoch gestart werden.
 
