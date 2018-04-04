@@ -4,9 +4,9 @@
 
 ## Installation
 
-- Download der Datei `DigitaleBriefwahl.Packer_*.zip` von der aktuellen Version von
+- Download der Datei `DigitaleBriefwahl.Packer-*.zip` von der aktuellen Version von
   [GitHub](https://github.com/ermshiperete/DigitaleBriefwahl/releases/latest)
-- Entpacken der Zip-Datei `DigitaleBriefwahl.Packer_*.zip` in ein beliebiges Verzeichnis. Die
+- Entpacken der Zip-Datei `DigitaleBriefwahl.Packer-*.zip` in ein beliebiges Verzeichnis. Die
   entpackten Dateien werden in den weiteren Schritten benötigt.
 
 ## Vorbereitung

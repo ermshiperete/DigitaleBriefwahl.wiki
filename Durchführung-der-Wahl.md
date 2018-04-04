@@ -1,4 +1,4 @@
-* Der Wahlausschus verschickt die .wahlurl-Datei sowie einen leeren Stimmzettel und der öffentliche Schlüssel
+* Der Wahlausschuss verschickt die .wahlurl-Datei sowie einen leeren Stimmzettel und der öffentliche Schlüssel
   für die manuelle Verschlüsselung an alle Wahlberechtigten.
 
   **Hinweis:** Neben der .wahlurl-Datei sollte auch der öffentliche Schlüssel sowie der Stimmzettel mitgeschickt
