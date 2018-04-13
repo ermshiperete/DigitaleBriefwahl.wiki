@@ -10,6 +10,8 @@ Anschliessend wird der Stimmzettel mit dem öffentlichen Schlüssel des Wahlauss
 und eine Email vorbereitet, die den verschlüsselten Stimmzettel als Anhang enthält. Der Dateiname des
 verschlüsselten Stimmzettels ist zufällig, um eine Zuordnung zu einer Person zu erschweren.
 
+**Tipp:** Um weniger Stimmen abzugeben als möglich, in der Liste den Eintrag `<Enthaltung>` auswählen!
+
 Über das Menü ist es möglich, einen unverschlüsselten ausgefüllten Stimmzettel abzuspeichern. Dabei kann
 das Verzeichnis gewählt werden, in dem der Stimmzettel abgespeichert wird. Der Dateiname wird in einer
 Meldung angezeigt.
