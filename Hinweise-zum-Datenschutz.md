@@ -1,4 +1,4 @@
-Im Falle eines Programmfehlers werden nach Zustimmung durch den Benutzer Daten an bugsnag.com gesendet,
+Im Falle eines Programmfehlers werden nach Zustimmung durch den Benutzer Daten an [bugsnag.com](https://bugsnag.com) gesendet,
 um die Behebung des Fehlers zu ermöglichen. Neben dem aufgetretenen Fehler werden das Betriebssystem,
 der Computername sowie eine anonymisierte Benutzerkennung übertragen.
 
