@@ -2,11 +2,14 @@ Nachdem die Schlüssel erzeugt sowie die `wahl.ini` erstellt wurde, kann die Dig
 gepackt und an die Wahlberechtigten verschickt werden.
 
 Dazu muss die Datei mit dem öffentlichen Schlüssel sowie die `wahl.ini` in das Verzeichnis mit den Binärdateien
-kopiert werden. Anschliessend die Datei `Packer.exe` aufrufen. Diese Anwendung erstellt eine .wahl-Datei, die alles
-enthält, was zum Ausführen der Digitalen Briefwahl notwendig ist. Der dabei erzeugte Dateinamen richtet sich nach
-dem Titel der Wahlen, also z.B. `Vereinswahlen_2018.wahl`
+kopiert werden. Anschliessend die Datei `Packer.exe` aufrufen. Diese Anwendung erstellt eine .wahl-Datei, die
+alles enthält, was zum Ausführen der Digitalen Briefwahl notwendig ist. Der dabei erzeugte Dateinamen richtet
+sich nach dem Titel der Wahlen, also z.B. `Vereinswahlen_2018.wahl`.
 
-Die .wahl-Datei kann nun an die Wahlberechtigten verschickt werden. Die `Packer.exe` versucht, die notwendigen
+Die .wahl-Datei sollte nun auf einen Server hochgeladen werden, wo sie öffentlich zugänglich ist, z.B. Google Drive. Der Link, unter dem die Datei heruntergeladen werden kann, muss anschliessend im Packer-Programm
+eingegeben werden. Daraufhin wird eine .wahlurl-Datei erzeugt (z.B. `Vereinswahlen_2018.wahlurl`).
+
+Die .wahlurl-Datei kann nun an die Wahlberechtigten verschickt werden. Die `Packer.exe` versucht, die notwendigen
 Dateien als Anhang an eine Email anzuhängen. Falls das scheitert werden zusätzlich die Dateinamen der .wahl-Datei
 sowie des leeren Stimmzettels und öffentlichen Schlüssels (beides für die manuelle Verschlüsselung) angezeigt,
 die an eine Email angehängt werden sollten.
