@@ -9,6 +9,8 @@ sich nach dem Titel der Wahlen, also z.B. `Vereinswahlen_2018.wahl`.
 Die .wahl-Datei sollte nun auf einen Server hochgeladen werden, wo sie öffentlich zugänglich ist, z.B. Google Drive. Der Link, unter dem die Datei heruntergeladen werden kann, muss anschliessend im Packer-Programm
 eingegeben werden. Daraufhin wird eine .wahlurl-Datei erzeugt (z.B. `Vereinswahlen_2018.wahlurl`).
 
+**Achtung!** Bitte sicherstellen, dass die Datei für jedermann ohne Anmeldung herunterladbar ist.
+
 Die .wahlurl-Datei kann nun an die Wahlberechtigten verschickt werden. Die `Packer.exe` versucht, die notwendigen
 Dateien als Anhang an eine Email anzuhängen. Falls das scheitert werden zusätzlich die Dateinamen der .wahl-Datei
 sowie des leeren Stimmzettels und öffentlichen Schlüssels (beides für die manuelle Verschlüsselung) angezeigt,
@@ -17,6 +19,6 @@ die an eine Email angehängt werden sollten.
   **Hinweis:** Bitte in der Email einen Link auf das [Wiki](https://github.com/ermshiperete/DigitaleBriefwahl/wiki/Installation)
   einfügen, damit die Wähler bei Problemen erst einmal dort nach Hilfe suchen können.
 
-Es empfiehlt sich, die Wahl durch Ausführen der .wahl-Datei zu testen.
+Es empfiehlt sich, die Wahl durch Ausführen der .wahlurl-Datei zu testen.
 
 [[ Weiter mit: Durchführung der Wahl | Durchführung der Wahl ]]
