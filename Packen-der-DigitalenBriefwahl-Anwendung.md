@@ -6,10 +6,14 @@ kopiert werden. Anschliessend die Datei `Packer.exe` aufrufen. Diese Anwendung e
 alles enthält, was zum Ausführen der Digitalen Briefwahl notwendig ist. Der dabei erzeugte Dateinamen richtet
 sich nach dem Titel der Wahlen, also z.B. `Vereinswahlen_2018.wahl`.
 
-Die .wahl-Datei sollte nun auf einen Server hochgeladen werden, wo sie öffentlich zugänglich ist, z.B. Google Drive. Der Link, unter dem die Datei heruntergeladen werden kann, muss anschliessend im Packer-Programm
-eingegeben werden. Daraufhin wird eine .wahlurl-Datei erzeugt (z.B. `Vereinswahlen_2018.wahlurl`).
+Die .wahl-Datei sollte nun auf einen Server hochgeladen werden, wo sie öffentlich zugänglich ist, z.B. Google Drive oder Microsoft OneDrive. Der Link, unter dem die Datei heruntergeladen werden kann, muss anschliessend im
+Packer-Programm eingegeben werden. Daraufhin wird eine .wahlurl-Datei erzeugt (z.B.
+`Vereinswahlen_2018.wahlurl`).
 
 **Achtung!** Bitte sicherstellen, dass die Datei für jedermann ohne Anmeldung herunterladbar ist.
+
+**Hinweis:** Falls die Datei auf Microsofts OneDrive hochgeladen wird, bitte "Embed"-Code erzeugen
+[[1]](https://bydik.com/onedrive-direct-link/) und den gesamten Code auf der Kommandozeile eingeben.
 
 Die .wahlurl-Datei kann nun an die Wahlberechtigten verschickt werden. Die `Packer.exe` versucht, die notwendigen
 Dateien als Anhang an eine Email anzuhängen. Falls das scheitert werden zusätzlich die Dateinamen der .wahl-Datei
@@ -20,5 +24,7 @@ die an eine Email angehängt werden sollten.
   einfügen, damit die Wähler bei Problemen erst einmal dort nach Hilfe suchen können.
 
 Es empfiehlt sich, die Wahl durch Ausführen der .wahlurl-Datei zu testen.
+
+[1] https://bydik.com/onedrive-direct-link/
 
 [[ Weiter mit: Durchführung der Wahl | Durchführung der Wahl ]]
