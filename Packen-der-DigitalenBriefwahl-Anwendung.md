@@ -15,6 +15,9 @@ Packer-Programm eingegeben werden. Daraufhin wird eine .wahlurl-Datei erzeugt (z
 **Hinweis:** Falls die Datei auf Microsofts OneDrive hochgeladen wird, bitte "Embed"-Code erzeugen
 [[1]](https://bydik.com/onedrive-direct-link/) und den gesamten Code auf der Kommandozeile eingeben.
 
+**Hinweis:** Falls die Datei auf Google Drive hochgeladen wird, kann die "Get Link"-Funktion verwendet werden.
+Das Packer-Programm wandelt diesen Link um in einen Link, der ein direktes Download erlaubt.
+
 Die .wahlurl-Datei kann nun an die Wahlberechtigten verschickt werden. Die `Packer.exe` versucht, die notwendigen
 Dateien als Anhang an eine Email anzuhängen. Falls das scheitert werden zusätzlich die Dateinamen der .wahl-Datei
 sowie des leeren Stimmzettels und öffentlichen Schlüssels (beides für die manuelle Verschlüsselung) angezeigt,
