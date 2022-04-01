@@ -2,7 +2,7 @@
 
 [[ Vorbereitung der Wahl | Vorbereitung-der-Wahl ]]
 
-* [[ Erstellen des GPG Schlüsselpaars | Vorbereitung-der-Wahl ]]
+* [[ Erstellen des GPG Schlüsselpaars | Vorbereitung-der-Wahl#erstellen-des-gpg-schl%C3%BCsselpaars ]]
 * [[ Erstellen des Stimmzettels | Erstellen-des-Stimmzettels ]]
 * [[ Packen der Digitalen Briefwahl Anwendung | Packen-der-DigitalenBriefwahl-Anwendung ]]
 
