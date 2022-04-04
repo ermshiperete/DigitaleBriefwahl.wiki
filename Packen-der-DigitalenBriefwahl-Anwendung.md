@@ -4,9 +4,13 @@ gepackt und an die Wahlberechtigten verschickt werden.
 Dazu muss die Datei mit dem öffentlichen Schlüssel sowie die `wahl.ini` in das Verzeichnis mit den Binärdateien
 kopiert werden. Anschliessend die Datei `Packer.exe` aufrufen. Diese Anwendung erstellt eine .wahl-Datei, die
 alles enthält, was zum Ausführen der Digitalen Briefwahl notwendig ist. Der dabei erzeugte Dateinamen richtet
-sich nach dem Titel der Wahlen, also z.B. `Vereinswahlen_2018.wahl`.
+sich nach dem Titel der Wahlen, also z.B. `Vereinswahlen_2018.wahl`. Anschließend wird die .wahl-Datei in ein
+GitHub Gist hochgeladen. Dafür ist ein GitHub Token notwendig.
 
-Die .wahl-Datei sollte nun auf einen Server hochgeladen werden, wo sie öffentlich zugänglich ist, z.B. Google Drive oder Microsoft OneDrive. Der Link, unter dem die Datei heruntergeladen werden kann, muss anschliessend im
+### Alternatives Vorgehen
+
+Alternativ kann der Parameter `--no-gist` and `Packer.exe` übergeben werden und die .wahl-Datei manuell auf
+einen öffentlich zugänglichen Server hochgeladen werden, z.B. Google Drive oder Microsoft OneDrive. Der Link, unter dem die Datei heruntergeladen werden kann, muss anschliessend im
 Packer-Programm eingegeben werden. Daraufhin wird eine .wahlurl-Datei erzeugt (z.B.
 `Vereinswahlen_2018.wahlurl`).
 
