@@ -17,7 +17,7 @@ Im Folgenden werden die notwendigen Schritte auf der Kommandozeile beschrieben. 
 Oberfläche findet sich z.B. [hier](https://gpg4win.de/doc/de/gpg4win-compendium_12.html) (Kapitel 7 und 7.1; das
 GPG Schlüsselpaar wird hier als OpenPGP-Zertifikat bezeichnet).
 
-- Erzeugen eines GPG Schlüsselpaars (2048 bits RSA+RSA - das ist der Default im aktuellen GPG)
+- Erzeugen eines GPG Schlüsselpaars (3072 bits RSA+RSA - das ist der Default im aktuellen GPG)
 
         gpg --gen-key
 
@@ -26,6 +26,8 @@ GPG Schlüsselpaar wird hier als OpenPGP-Zertifikat bezeichnet).
 
     Beim Aufruf der Befehle von der Kommandozeile ist es sinnvoll, sich die Schlüssel-ID zu notieren, die am Ende
     ausgegeben wird, z.B. `pub   2048R/13D30BFB8207E55E`. Die Schlüssel-ID wird in den folgenden Schritten wieder benötigt.
+
+- Das Gültigkeitsdatum kann mittels `gpg --edit-key 13D30BFB8207E55E` geändert werden.
 
 - Backup des GPG Schlüsselpaars
 
