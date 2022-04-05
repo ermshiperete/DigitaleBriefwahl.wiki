@@ -10,7 +10,6 @@ Die Installation des Launchers ist abhängig vom verwendeten Betriebssystem:
 
 - [Windows](#windows)
 - [Linux](#ubuntuwasta-linux)
-- [Mac OS X](#mac-os-x)
 
 ## Windows
 
@@ -52,18 +51,6 @@ Abhängigkeiten von Hand installiert werden: es muss ein Mono > 5 installiert se
 
 ## Mac OS X
 
-Auf der [GitHub Release-Seite](https://github.com/ermshiperete/DigitaleBriefwahl/releases/latest) die neueste Version des Launchers herunterladen
-(`DigitaleBriefwahl.Launcher.Mac-*.pkg`, also z.B. `DigitaleBriefwahl.Launcher.Mac-0.3.2.pkg`). Anschließend im Kontext-Menü der Datei (Ctrl-Klick)
-"Open" auswählen. Dies öffnet eine Warnung weil der Launcher nicht signiert ist. Mittels des "Open"-Buttons kann das Installationsprogramm
-für den Launcher jedoch gestart werden.
-
-[[ img/MacInstaller.png ]]
-
-Außerdem muss das [Mono Framework](http://www.mono-project.com/download/stable/) (Version > 5) installiert sein bzw. werden.
-
-**ACHTUNG:** Falls das Mono Framework nicht installiert ist, kommt beim Aufruf der Digitalen Briefwahl
-eine Meldung, die die Möglichkeit zum Herunterladen gibt. Allerdings funktioniert der dabei hinterlegte
-Link nicht, es öffnet sich ein Browser-Fenster mit einer Fehlermeldung. Deshalb bitte das Mono Framework
-von http://www.mono-project.com/download/stable/ herunterladen und installieren!
+Leider kann keine Version für Mac OS X angeboten werden. Mac-Nutzer können die Windows- oder Linux-Version unter Parallels installieren.
 
 Weiter mit: [[ Bedienung der Digitalen Briefwahl Anwendung | Bedienung-der-Digitalen-Briefwahl-Anwendung ]]
