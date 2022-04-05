@@ -27,7 +27,8 @@ GPG Schlüsselpaar wird hier als OpenPGP-Zertifikat bezeichnet).
     Beim Aufruf der Befehle von der Kommandozeile ist es sinnvoll, sich die Schlüssel-ID zu notieren, die am Ende
     ausgegeben wird, z.B. `pub   2048R/13D30BFB8207E55E`. Die Schlüssel-ID wird in den folgenden Schritten wieder benötigt.
 
-- Das Gültigkeitsdatum kann mittels `gpg --edit-key 13D30BFB8207E55E` geändert werden.
+- Das Gültigkeitsdatum kann mittels `gpg --edit-key 13D30BFB8207E55E` geändert werden. Dann mittels `key 0` den Subkey
+  auswählen und per `expire` das Ablaufdatum festlegen.
 
 - Backup des GPG Schlüsselpaars
 
