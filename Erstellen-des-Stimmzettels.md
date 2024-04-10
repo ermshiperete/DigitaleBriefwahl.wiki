@@ -68,6 +68,10 @@ Der Abschnitt [Wahlen] definiert allgemeine Einstellungen für die Digitale Brie
   wird für das Punktesystem verwendet, bei dem die Reihenfolge der Stimmen mit in die Stimmzählung
   eingeht. Entsprechend der Anzahl der abzugebenden Stimmen werden Auswahlfelder angezeigt, mit denen
   die Kandidaten gewählt werden können.
+* `FehlendOk=` (optional, nur bei `Weighted`) legt fest, dass nicht ausgefüllte
+  Felder OK sind. Dies ist dann wichtig, wenn weniger Kandidaten als zu vergebende
+  Stimmen zur Verfügung stehen. Mögliche Werte sind `true` und `false`. Default
+  ist `false`.
 * `Stimmen=` legt die Anzahl der abzugebenden Stimmen fest.
 * `KandidatX=` listet die Kandidaten auf. `X` wird dabei von 1 an inkrementiert. Je Feld sollte ein
   Name stehen.
