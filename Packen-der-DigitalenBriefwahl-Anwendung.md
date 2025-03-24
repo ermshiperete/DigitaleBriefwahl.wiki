@@ -1,7 +1,7 @@
 Nachdem die Schlüssel erzeugt sowie die `wahl.ini` erstellt wurde, kann die DigitaleBriefwahl-Anwendung
 gepackt und an die Wahlberechtigten verschickt werden.
 
-Dazu muss die Datei mit dem öffentlichen Schlüssel sowie die `wahl.ini` in das Verzeichnis mit den Binärdateien
+Dazu muss die Datei mit dem öffentlichen Schlüssel (`<Schlüssel-ID>.asc`) sowie die `wahl.ini` in das Verzeichnis mit den Binärdateien
 kopiert werden. Anschliessend die Datei `Packer.exe` aufrufen. Diese Anwendung erstellt eine .wahl-Datei, die
 alles enthält, was zum Ausführen der Digitalen Briefwahl notwendig ist. Der dabei erzeugte Dateinamen richtet
 sich nach dem Titel der Wahlen, also z.B. `Vereinswahlen_2018.wahl`. Anschließend wird die .wahl-Datei in ein
